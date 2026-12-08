@@ -31,7 +31,7 @@ Linux distribution.
 1. Either create a new SSH key or select a previously generated one
 1. Click `Launch Instance`
 1. Click `View Instances` at the bottom of the screen
-1. Wait until `Status Checks` reads `2/2 checks passed`
+1. Wait until `Status Checks` reads `3/3 checks passed`
 1. Obtain the public ip address of your instance and ssh into it using your private key, eg `ssh -i my-private-key ec2-user@34.209.215.10`
 1. `ls --all -l --human-readable`, note that `root` has created a file during creation
 1. `touch ~/dolphins-suck.txt` to create a file in your home directory
