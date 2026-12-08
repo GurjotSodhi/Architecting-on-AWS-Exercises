@@ -1,10 +1,9 @@
 # Overview
-This document contains the steps that were covered in the
-[AWS 101](https://classroom.google.com/c/MjA0NzEyMjA0OFpa) labs.
-Useful if you missed a class or forgot a step.
+This document contains additonal handson exercises for Architecting on AWS.
 
+## Note: Upon completing the handson; delete all resources to avoid any unnecessary charges.
 # Prerequisites
-* An AWS account
+* An AWS Free Tier account
 * An SSH client, [OpenSSH](https://www.openssh.com/) preferred
 
 # Lab 1: EC2 Virtual Servers
@@ -15,8 +14,8 @@ Linux distribution.
 1. Log into the AWS console
 1. switch to the `N. Virginia` region -- we need everyone to be in the same region
 1. Search for `ec2` in the search bar and bring up the EC2 Dashboard
-1. Click `Launch Instance` and select `Amazon Linux AMI 2017.03.0 (HVM)`
-1. Select `t2.micro` type and click `Next: Configure Instance Details`
+1. Click `Launch Instance` and select `Amazon Linux AMI 2023`
+1. Select `t3.micro` type and click `Next: Configure Instance Details`
 1. Make sure to select a public subnet if you are **not** using the default VPC
 1. Make sure that `Auto-assign Public IP` is set to `Enable`
 1. Expand `Advanced Details` to reveal the `User data` section
