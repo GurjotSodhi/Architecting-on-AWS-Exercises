@@ -1,7 +1,7 @@
 # Overview
 This document contains additonal handson exercises for Architecting on AWS.
 
-## Note: Upon completing the handson; delete all resources to avoid any unnecessary charges.
+## Note: If using AWS Free Tier account, Upon completing the handson delete all resources to avoid any unnecessary charges.
 # Prerequisites
 * An AWS Free Tier account
 * An SSH client, [OpenSSH](https://www.openssh.com/) preferred
