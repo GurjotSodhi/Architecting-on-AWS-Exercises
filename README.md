@@ -209,7 +209,7 @@ We'll be observing how volumes behave and how to clone instances.
 # Lab 5: Elastic Load Balancers
 
 ## Create Docker AMI
-1. Spin up an Amazon Linux EC2 instance, `t2.nano` or `t2.micro` will do
+1. Spin up an Amazon Linux EC2 instance, `t3.nano` or `t3.micro` will do
 1. `sudo yum update` -- patch any security vulnerabilities
 1. `sudo yum install docker` -- install Docker runtime
 1. `groups ec2-user`
