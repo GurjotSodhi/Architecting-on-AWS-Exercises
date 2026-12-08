@@ -461,7 +461,7 @@ In this lab we'll create an empty cluster ready to accept work.
 ## Create ECS Instances
 1. [Look up the AMI](http://docs.aws.amazon.com/AmazonECS/latest/developerguide/ecs-optimized_AMI.html) to use for your region
 1. Create 2 instances from the AMI -- ideally in different availability zones
-1. `t2.nano` should do just fine
+1. `t3.nano` should do just fine
 1. **Important:** `IAM Role` and select `ecsInstanceRole` from the list
 1. `Advanced Details` and enter the script below
 1. `Storage` and leave defaults
