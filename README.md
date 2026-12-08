@@ -34,7 +34,7 @@ Linux distribution.
 1. Wait until `Status Checks` reads `3/3 checks passed`
 1. Obtain the public ip address of your instance and ssh into it using your private key, eg `ssh -i my-private-key ec2-user@34.209.215.10`
 1. `ls --all -l --human-readable`, note that `root` has created a file during creation
-1. `touch ~/dolphins-suck.txt` to create a file in your home directory
+1. `touch ~/<filename>.txt` to create a file in your home directory
 1. `sudo yum update` to update the OS
 1. `df --print-type --human-readable` to list the currently mounted file systems
 1. `lsblk --list --fs` to list available disks
@@ -44,7 +44,7 @@ Linux distribution.
 1. `lsblk --list --fs` to see that the volume is now mounted
 1. `sudo chown --recursive ec2-user:ec2-user /mnt/data` to make your account the volume's owner
 1. `ls --all -l --human-readable /mnt` to show the new user and group values
-1. `touch /mnt/data/dolphins-still-suck.txt` to put a file onto the new volume
+1. `touch /mnt/data/<new filename>.txt` to put a file onto the new volume
 1. `ls --all -l --human-readable /mnt/data` to prove the file exists
 
 
@@ -58,10 +58,10 @@ touch "/home/ec2-user/${FILENAME}"
 ```
 
 ## Instance Tags
-* `Name` - the name of your instance, eg `NCC-1701`
-* `Purpose` - the role or reason the instance will play in a project, eg. `lab playground`
-* `Project` - the project name to attribute billing to, eg `AWS Study Group`
-* `Creator` - user or tool that created the instance, eg `luke@disney.com`
+* `Name` - the name of your instance, eg `aws-2026`
+* `Purpose` - the role or reason the instance will play in a project, eg. `AWS playground`
+* `Project` - the project name to attribute billing to, eg `AWS Handson`
+* `Creator` - user or tool that created the instance, eg `user@example.com`
 * `Environment` - the context the instance is being used in, eg `production`
 * `Freetext` - any notes you might to store, eg. `Root password is super-secret`
 
